@@ -63,7 +63,7 @@ nav{
   min-height:100vh;
   background:var(--black);
   display:flex;flex-direction:column;justify-content:center;
-  padding:110px 5% 70px;
+  padding:100px 4% 60px;
   position:relative;overflow:hidden;
 }
 /* Animated gradient orbs */
@@ -77,7 +77,7 @@ nav{
 .hero-inner{
   max-width:1200px;margin:0 auto;width:100%;
   display:grid;grid-template-columns:1.1fr 0.9fr;gap:60px;align-items:center;
-  position:relative;z-index:1;
+  position:relative;z-index:1;overflow: hidden;
 }
 .hero-eyebrow{
   font-family:'Montserrat',sans-serif;font-size:10.5px;font-weight:700;
@@ -85,14 +85,14 @@ nav{
   display:flex;align-items:center;gap:12px;
 }
 .hero-eyebrow .bar{width:36px;height:2px;}
-.hero h1{font-size:clamp(38px,5.5vw,68px);color:white;font-weight:900;margin-bottom:26px;}
+.hero h1{font-size:36px;color:white;font-weight:900;margin-bottom:26px;}
 .hero h1 .line2{
   font-style:italic;
   background:linear-gradient(90deg,var(--orange),var(--teal));
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
   display:block;
 }
-.hero-sub{font-size:16.5px;color:rgba(255,255,255,0.65);max-width:500px;margin-bottom:40px;line-height:1.8;}
+.hero-sub{font-size:15px;color:rgba(255,255,255,0.65);max-width:500px;margin-bottom:40px;line-height:1.8;}
 .hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:50px;}
 .btn{
   display:inline-block;padding:13px 30px;
@@ -1030,19 +1030,33 @@ els.forEach(el => obs.observe(el));
 
 // Hamburger menu
 const ham = document.getElementById('hamBtn');
-const nav = document.getElementById('navlinks');
-let open = false;
-ham.addEventListener('click', () => {
-  open = !open;
+const navlinks = document.getElementById('navlinks');
+let menuOpen = false;
+ham.addEventListener('click', function() {
+  menuOpen = !menuOpen;
   if (open) {
-    nav.style.cssText = 'display:flex;flex-direction:column;position:fixed;top:70px;left:0;right:0;background:rgba(10,10,10,0.98);padding:28px 5%;gap:20px;border-bottom:3px solid var(--orange);z-index:999;';
+    navlinks.style.display = 'flex';
+    navlinks.style.flexDirection = 'column';
+    navlinks.style.position = 'fixed';
+    navlinks.style.top = '70px';
+    navlinks.style.left = '0';
+    navlinks.style.right = '0';
+    navlinks.style.background = 'rgba(10,10,10,0.98)';
+    navlinks.style.padding = '20px 5%';
+    navlinks.style.gap = '20px';
+    navlinks.style.borderBottom = '3px solid #E8711A';
+    navlinks.style.zIndex = '9999';
   } else {
-    nav.style.cssText = '';
+    navlinks.style.display = 'none';
   }
 });
 
 // Close mobile nav on link click
-nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { open = false; nav.style.cssText = ''; }));
+navlinks.querySelectorAll('a').forEach(function(a) {a.addEventListener('click', function () {
+  menuOpen = false;
+  navlinks.style.display = 'none';
+ });
+});
 
 // Active nav link on scroll
 const sections = document.querySelectorAll('section[id],div[id]');
