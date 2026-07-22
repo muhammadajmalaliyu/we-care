@@ -435,6 +435,7 @@ footer{background:var(--black);color:rgba(255,255,255,0.6);padding:64px 5% 24px;
 /* ── RESPONSIVE ── */
 @media(max-width:900px){
   .hero-inner,.about-grid,.mv-inner,.contact-grid,.team-intro,.prog-intro-grid{grid-template-columns:1fr;}
+  .nav-links {display: none !important;}
   .hero h1 {font-size: 34px !important;}
   .hero {overflow-x: hidden;}
   .hero-right{display:none;}
@@ -1032,34 +1033,35 @@ const obs = new IntersectionObserver(e => e.forEach(x => x.isIntersecting && x.t
 els.forEach(el => obs.observe(el));
 
 // Hamburger menu
-const ham = document.getElementById('hamBtn');
-const navlinks = document.getElementById('nav-links');
+const hamBtn = document.getElementById('hamBtn');
+const navUl = document.querySelector('.nav-links');
 let menuOpen = false;
 ham.addEventListener('click', function() {
   menuOpen = !menuOpen;
   if (open) {
-    navlinks.style.display = 'flex';
-    navlinks.style.flexDirection = 'column';
-    navlinks.style.position = 'fixed';
-    navlinks.style.top = '70px';
-    navlinks.style.left = '0';
-    navlinks.style.right = '0';
-    navlinks.style.background = 'rgba(10,10,10,0.98)';
-    navlinks.style.padding = '20px 5%';
-    navlinks.style.gap = '20px';
-    navlinks.style.borderBottom = '3px solid #E8711A';
-    navlinks.style.zIndex = '9999';
+    navUl.style.flexDirection = 'column';
+    navUl.style.position = 'fixed';
+    navUl.style.top = '70px';
+    navUl.style.display = 'flex';
+    navUl.style.left = '0';
+    navUl.style.right = '0';
+    navUl.style.background = 'rgba(10,10,10,0.98)';
+    navUl.style.padding = '20px 5%';
+    navUl.style.gap = '20px';
+    navUl.style.borderBottom = '3px solid #E8711A';
+    navUl.style.zIndex = '9999';
   } else {
-    navlinks.style.display = 'none';
+    navUl.style.display = 'none';
   }
 });
 
 // Close mobile nav on link click
-navlinks.querySelectorAll('a').forEach(function(a) {a.addEventListener('click', function () {
-  menuOpen = false;
-  navlinks.style.display = 'none';
- });
-});
+document.querySelectorAll('.nav-links a').forEach(function(a){
+  a.addEventListener('click', function(){
+    menuOpen = false;
+    navUl.style.display = 'none';
+  })
+})
 
 // Active nav link on scroll
 const sections = document.querySelectorAll('section[id],div[id]');
