@@ -1038,11 +1038,11 @@ const navUl = document.querySelector('.nav-links');
 let menuOpen = false;
 hamBtn.addEventListener('click', function() {
   menuOpen = !menuOpen;
-  if (open) {
+  if (menuOpen) {
+    navUl.style.setProperty('display', 'flex', 'important');
     navUl.style.flexDirection = 'column';
     navUl.style.position = 'fixed';
     navUl.style.top = '70px';
-    navUl.style.display = 'flex';
     navUl.style.left = '0';
     navUl.style.right = '0';
     navUl.style.background = 'rgba(10,10,10,0.98)';
@@ -1051,7 +1051,7 @@ hamBtn.addEventListener('click', function() {
     navUl.style.borderBottom = '3px solid #E8711A';
     navUl.style.zIndex = '9999';
   } else {
-    navUl.style.display = 'none';
+    navUl.style.setProperty('display', 'none', 'important');
   }
 });
 
@@ -1059,7 +1059,7 @@ hamBtn.addEventListener('click', function() {
 document.querySelectorAll('.nav-links a').forEach(function(a){
   a.addEventListener('click', function(){
     menuOpen = false;
-    navUl.style.display = 'none';
+    navUl.style.setProperty('display', 'none', 'important');
   })
 })
 
@@ -1105,7 +1105,8 @@ function sendEmail() {
     btn.disabled = false;
     btn.textContent = 'Send Message ❤️';
   }, function(error) {
-    showStatus('❌ Failed to send. Please email us directly at wecarelifelongfoundation@gmail.com', 'error');
+    console.log('EmailJS Error:', error)
+    showStatus('❌ Error: ' + (error.text || error.message || JSON.stringify(error)));
     btn.disabled = false;
     btn.textContent = 'Send Message ❤️';
   });
