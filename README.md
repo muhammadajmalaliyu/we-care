@@ -1,38 +1,40 @@
-# WE CARE Lifelong Empowerment Foundation Website
 
-A modern, responsive website for **WE CARE Lifelong Empowerment Foundation**, a Nigerian NGO dedicated to improving the health, dignity, and well-being of elderly citizens through medical outreach, welfare programmes, advocacy, and community partnerships.
+# WE CARE Lifelong Empowerment Foundation
 
----
+**Promoting the health, dignity and well-being of elderly citizens.**
 
-## Features
+## About the Project
 
-- Modern premium landing page
-- Fully responsive design
-- Hero section with NGO branding
-- About section
-- Programmes showcase
-- Leadership section
-- Gallery
-- Contact section
-- Donate Call-to-Action
-- Smooth scrolling navigation
-- Clean typography and modern UI
-- Pure HTML & CSS
+The WE CARE Lifelong Empowerment Foundation website is a modern, responsive web platform developed for a Nigerian non-governmental organisation committed to improving the lives of elderly citizens.
 
----
+The foundation focuses on medical outreach, welfare programmes, advocacy and community partnerships to promote healthier, safer and more dignified lives for senior citizens.
 
-## Technologies Used
+The website provides visitors with information about the foundation, its programmes, leadership, activities and opportunities to get involved.
+
+## Key Features
+
+- Modern and responsive landing page.
+- Foundation branding and hero section.
+- About the organisation section.
+- Programmes and initiatives showcase.
+- Leadership profiles.
+- Image gallery.
+- Contact section.
+- Donation call-to-action.
+- Smooth-scrolling navigation.
+- Mobile-friendly user interface.
+- Clean typography and modern visual design.
+
+## Technology Stack
 
 - HTML5
 - CSS3
 - Google Fonts
-- Responsive Design
-
----
+- Responsive Web Design
 
 ## Project Structure
 
-```
+```text
 /
 ├── index.html
 ├── assets/
@@ -42,25 +44,21 @@ A modern, responsive website for **WE CARE Lifelong Empowerment Foundation**, a 
 └── README.md
 ```
 
----
-
 ## Getting Started
 
-Clone the repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/wecare-foundation.git
+git clone https://github.com/muhammadajmalaliyu/we-care.git
 ```
 
-Open the project folder and launch:
+### Run Locally
 
-```
-index.html
-```
+1. Open the project folder.
+2. Locate `index.html`.
+3. Open the file in your web browser.
 
-No installation, build tools, or dependencies are required.
-
----
+No installation, build tools or external dependencies are required.
 
 ## Website Sections
 
@@ -72,66 +70,32 @@ No installation, build tools, or dependencies are required.
 - Contact
 - Donate
 
----
+## Responsive Design
+
+The website is designed to provide a consistent browsing experience across:
+
+- Desktop computers
+- Laptops
+- Tablets
+- Mobile devices
 
 ## Customization
 
-You can easily modify:
+The website structure allows updates to the foundation's branding, colours, images, leadership profiles, gallery, contact information and social media links.
 
-- Foundation logo
-- Hero content
-- Colours
-- Images
-- Leadership profiles
-- Gallery
-- Contact information
-- Donation button
-- Social media links
+## Live Website
 
----
+Visit: https://we-care-beige.vercel.app/
 
-## Responsive Design
+## Developer
 
-Optimized for:
+**Muhammad Ajmal Aliyu**
 
-- Desktop
-- Laptop
-- Tablet
-- Mobile devices
+Web Application Developer | Digital Solutions Builder
+
+- GitHub: https://github.com/muhammadajmalaliyu
+- LinkedIn: https://www.linkedin.com/in/muhammadajmalaliyu/
 
 ---
 
-## Future Improvements
-
-- Online donation integration (Paystack)
-- Volunteer registration
-- Events calendar
-- News & blog section
-- Success stories
-- Newsletter subscription
-- Admin dashboard
-- CMS integration
-- Accessibility improvements
-- Multi-language support
-
----
-
-## Mission
-
-To improve the health, dignity, and quality of life of elderly Nigerians through sustainable healthcare initiatives, welfare programmes, community partnerships, and compassionate service.
-
----
-
-## License
-
-This project is available for educational and commercial use.
-
----
-
-## Developed By
-
-**AUDIO ARTS AFRICA**
-
-Creative Digital Solutions
-
-Made with ❤️ in Nigeria.
+*Building a healthier, more dignified future for elderly citizens.*
